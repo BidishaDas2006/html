@@ -1,0 +1,71 @@
+/*.heading{
+    color:red;
+}
+button{
+    background-color: green;
+}
+h1{
+    text-align:center;
+    text-transform: capitalize;
+}
+.name{
+    font-family: 'Times New Roman', Times, serif;
+}
+#outer{
+    font-size:25px;
+}
+#inner{
+    font-size:10px;
+}*/
+
+/*#navbar{
+    height:60 px;
+    
+    background-color:black;
+    color:white;
+   
+   
+
+}
+#logo{
+    color:#f08804;
+    font-size:25px;
+}
+button{
+    background-color:#f08804;
+
+    
+}
+a{
+    margin-right: 200px;
+}
+    
+    
+.contentbox{
+    height:100px;
+    width:100px;
+    border:2px,solid,black;
+    display:inline-block;
+
+}
+footer{
+    color:white;
+    background-color: black;
+    text-align: center;
+
+}
+#content{
+    height:700px;
+}*/
+
+div{
+
+    height: 100px;
+    width:100px;
+    background-image: url(nature.photo.jpg.jpg);
+    background-size:cover;
+    position:fixed;
+    right:0px;
+    bottom:0px;
+}
+    
